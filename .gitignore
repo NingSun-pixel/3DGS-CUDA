@@ -1,0 +1,29 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++/CUDA 编译中间产物和动态库 (刚才 nvcc 生成的都在这里)
+*.o
+*.obj
+*.dll
+*.exe
+*.exp
+*.lib
+*.pyd
+
+# PyTorch 与 Setuptools 自动生成的构建文件夹
+build/
+dist/
+*.egg-info/
+
+# 编辑器配置文件 (防止两边 IDE 配置打架)
+.vscode/
+.idea/
+
+# 你的 3DGS 测试数据（点云通常几百MB，绝对不能放进 Git）
+*.ply
+*.ppm
+*.png
+*.jpg
+data/
